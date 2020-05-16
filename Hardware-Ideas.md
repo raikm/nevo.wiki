@@ -1,0 +1,1 @@
+links for recommended hardware
