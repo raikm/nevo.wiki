@@ -13,7 +13,7 @@
 ## TodoApps
 ### Things3
 
-## Plantsensor
+## Plantsensor <a name="plantsensors"></a>
 ### Xiaomi Plantsensors <a name="xiaomiplantsensors"></a>
 
 ## Homeautomation Backend <a name="homeautomationbackend"></a>
