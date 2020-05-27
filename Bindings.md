@@ -1,11 +1,17 @@
-# Vaccums
-## Xiaomi Roborock 
+# Table of Contents
+[Vacuums](#Vaccums)
 
-# TodoApps
-## Things3
 
-# Plantsensor
-## Xiaomi Plantsensors (name)
+## Vaccums
+### Xiaomi Roborock 
 
-# Homeautomation Backend
-## openhab
+## TodoApps
+### Things3
+
+## Plantsensor
+### Xiaomi Plantsensors (name)
+
+## Homeautomation Backend
+### openhab
+
+link to more details for openhab
