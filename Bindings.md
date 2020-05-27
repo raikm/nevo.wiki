@@ -1,14 +1,19 @@
 # Table of Contents
 1. [Vacuums](#vacuums)
-2. [Todo Apps](#todoapps)
+2. [Weather](#weatherapi)
+3. [Package Tracker](#packagetracker)
+4. [Todo Apps](#todoapps)
     1. [Things3](#things3)
-3. [Plantsensors](#plantsensors)
-    1. [Xiaomi Plantsensors](#xiaomiplantsensors)
-4. [Homeautomation Backend](#homeautomationbackend)
+5. [Plantsensors](#plantsensors)
+6. [Homeautomation Backend](#homeautomationbackend)
 
 ----
 ## Vacuums
 ### Xiaomi Roborock <a name="xiaomiplantsensors"></a>
+
+## Weather <a name="weatherapi"></a>
+
+## Package Tracker <a name="packagetracker"></a>
 
 ## TodoApps
 ### Things3
