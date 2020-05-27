@@ -5,7 +5,7 @@
 4. [Todo Apps](#todoapps)
     1. [Things3](#things3)
 5. [Plantsensors](#plantsensors)
-6. [Homeautomation Backend](#homeautomationbackend)
+6. [Homeautomation Backend](#homeautomation-backend)
 
 ----
 ## Vacuums
@@ -21,7 +21,7 @@
 ## Plantsensor <a name="plantsensors"></a>
 ### Xiaomi Plantsensors <a name="xiaomiplantsensors"></a>
 
-## Homeautomation Backend <a name="homeautomationbackend"></a>
+## Homeautomation Backend
 ### openhab
 
 link to more details for openhab
