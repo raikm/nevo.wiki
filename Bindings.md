@@ -16,11 +16,12 @@
 ## Package Tracker
 
 ### Request one package-number
-```javascript
 
-<!--Script-Code kann im unteren Bereich der Seite gesetzt werden, warten Sie, bis die Seite fertig geladen ist um diesen dann auszuführen.-->
+```html
 <script type="text/javascript" src="//www.17track.net/externalcall.js"></script>
 <script type="text/javascript">
+```
+```javascript
 function doTrack() {
     var num = 123456
     if(num===""){
@@ -40,16 +41,16 @@ function doTrack() {
         YQ_Num:num
     });
 }
-</script>
 ```
 ### Request multiple package-numbers
-```javascript
+```html
 <!--Behälter ist zur Verwendung für die Anzeige des Verfolgung-Eingabefelds.-->
 <div id="YQContainer"></div>
 
 <!--Script-Code kann im unteren Bereich der Seite gesetzt werden, warten Sie, bis die Seite fertig geladen ist um diesen dann auszuführen.-->
 <script type="text/javascript" src="//www.17track.net/externalcall.js"></script>
-<script type="text/javascript">
+```
+```javascript
 YQV5.trackMulti({
     //Erforderlich, die Container ID des Inhalte-Anbieters bestimmen.
     YQ_ContainerId:"YQContainer",
@@ -58,7 +59,6 @@ YQV5.trackMulti({
     //Optional, geben Sie die Benutzer Interface-Sprache an, die Standardsprache wird automatisch basierend auf den Browser-Einstellungen erkannt.
     YQ_Lang:"en"
 });
-</script>
 ```
 
 ## TodoApps
