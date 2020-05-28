@@ -16,10 +16,11 @@
 ## Package Tracker
 
 ### Aftership
-Package Tracking [docu](https://docs.aftership.com/api/4/delivery-status)
-[Admin Control](https://admin.aftership.com/)
-#### Conditions
-- Account needed
+- Package Tracking [docu](https://docs.aftership.com/api/4/delivery-status)
+- [Admin Control](https://admin.aftership.com/)
+- Conditions: Account needed!
+- [Github Aftership](https://github.com/AfterShip/aftership-sdk-python/blob/master/aftership/tracking.py)
+
 
 
 ## TodoApps
