@@ -15,51 +15,12 @@
 
 ## Package Tracker
 
-### Request one package-number
+### Aftership
+Package Tracking [docu](https://docs.aftership.com/api/4/delivery-status)
+[Admin Control](https://admin.aftership.com/)
+#### Conditions
+- Account needed
 
-```html
-<script type="text/javascript" src="//www.17track.net/externalcall.js"></script>
-<script type="text/javascript">
-```
-```javascript
-function doTrack() {
-    var num = 123456
-    if(num===""){
-        alert("Enter your number."); 
-        return;
-    }
-    YQV5.trackSingle({
-        //Erforderlich, die Container ID des Inhalte-Anbieters bestimmen.
-        YQ_ContainerId:"YQContainer",
-        //Optional, geben Sie Verfolgungsergebnis Höhe an, max Höhe 800px, Standard ist 560px.
-        YQ_Height:560,
-        //Optional - wählen Sie den Zusteller aus, standardmäßig wird dieser automatisch erkannt.
-        YQ_Fc:"0",
-        //Optional, geben Sie die Benutzer Interface-Sprache an, die Standardsprache wird automatisch basierend auf den Browser-Einstellungen erkannt.
-        YQ_Lang:"en",
-        //Erforderlich, geben Sie die Nummer an, die abgefragt werden soll.
-        YQ_Num:num
-    });
-}
-```
-### Request multiple package-numbers
-```html
-<!--Behälter ist zur Verwendung für die Anzeige des Verfolgung-Eingabefelds.-->
-<div id="YQContainer"></div>
-
-<!--Script-Code kann im unteren Bereich der Seite gesetzt werden, warten Sie, bis die Seite fertig geladen ist um diesen dann auszuführen.-->
-<script type="text/javascript" src="//www.17track.net/externalcall.js"></script>
-```
-```javascript
-YQV5.trackMulti({
-    //Erforderlich, die Container ID des Inhalte-Anbieters bestimmen.
-    YQ_ContainerId:"YQContainer",
-    //Optional, geben Sie Verfolgungsergebnis Höhe an, max Höhe 800px, Standard ist 560px.
-    YQ_Height:560,
-    //Optional, geben Sie die Benutzer Interface-Sprache an, die Standardsprache wird automatisch basierend auf den Browser-Einstellungen erkannt.
-    YQ_Lang:"en"
-});
-```
 
 ## TodoApps
 ### Things3
