@@ -16,6 +16,11 @@
 ## Package Tracker
 
 ### Aftership
+The main idea is to overview delievery-companies mails in a isolated gmail account. The process would be to forward mails what you get from post, ups etc.. to a specific mail that filters incomming mails and create package tracker in aftership.
+
+#### Connection to Gmail
+- follow steps from the [Gmail Doku](https://developers.google.com/gmail/api/quickstart/python?authuser=3)
+
 - Package Tracking [docu](https://docs.aftership.com/api/4/delivery-status)
 - [Admin Control](https://admin.aftership.com/)
 - Conditions: Account needed!
