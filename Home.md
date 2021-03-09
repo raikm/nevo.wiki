@@ -8,11 +8,11 @@ Planned Component Structure and Communication
 * Hafas Websocket
 * Homeassistant for device controls
 * Django Server
-> plant data
-> scripting data
-> package tracker
-> health data management
-> AutomationTools
+    * plant data
+    * scripting data
+    * package tracker
+    * health data management
+    * AutomationTools
 
 # Clients
 * Electron app for on Mac or Windows
