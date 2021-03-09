@@ -12,8 +12,7 @@ Planned Component Structure and Communication
 * > scripting data
 * > package tracker
 * > health data management
-* > 
-* AutomationTools
+* > AutomationTools
 
 # Clients
 * Electron app for on Mac or Windows
