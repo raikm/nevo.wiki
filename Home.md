@@ -14,6 +14,11 @@ Planned Component Structure and Communication
     * health data management
     * AutomationTools
 
+# External APIs
+* https://openweathermap.org
+* https://developers.aftership.com/reference/overview
+
+
 # Clients
 * Electron app for on Mac or Windows
 * Docker Vue JS Server for web interface for tablets
