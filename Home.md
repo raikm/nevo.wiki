@@ -4,7 +4,7 @@ Welcome to the HomeApp wiki!
 
 # Planned Component Structure and Communication
 
-![Componenten Diagramm](/doc/componentdiagramm_homeapp-2.svg?)
+![Componenten Diagramm](/doc/componentdiagramm_homeapp-2.svg)
 
 ## Backend Docker Container
 * Sonos Websocket
