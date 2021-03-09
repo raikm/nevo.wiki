@@ -1,20 +1,16 @@
 # Table of Contents
-1. [Vacuums](#vacuums)
-2. [Weather](#weather)
-3. [Package Tracker](#package-tracker)
-4. [Todo Apps](#todoapps)
-    1. [Things3](#things3)
-5. [Plantsensors](#plantsensors)
+1. [Weather](#weather)
+2. [Package Tracker](#package-tracker)
+3. [Plantsensors](#plantsensors)
 6. [Homeautomation Backend](#homeautomation-backend)
 
 ----
-## Vacuums
-### Xiaomi Roborock
 
 ## Weather
+### Openweathermap
+https://openweathermap.org/api
 
 ## Package Tracker
-
 ### Aftership
 The main idea is to overview delievery-companies mails in a isolated gmail account. The process would be to forward mails what you get from post, ups etc.. to a specific mail that filters incomming mails and create package tracker in aftership.
 
@@ -28,13 +24,11 @@ The main idea is to overview delievery-companies mails in a isolated gmail accou
 - [Github Aftership](https://github.com/AfterShip/aftership-sdk-python/blob/master/aftership/tracking.py)
 
 
-## TodoApps
-### Things3
-https://pypi.org/project/things3-api/
+
 ## Plantsensors
 ### Xiaomi Plantsensors
 
 ## Homeautomation Backend
-### openhab
+### home assistant
 
-link to more details for openhab
+https://developers.home-assistant.io/docs/api/websocket/
