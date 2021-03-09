@@ -10,6 +10,7 @@ Planned Component Structure and Communication
 * Django Server
 ** plant data
 ** scripting data
+** package tracker
 * AutomationTools
 
 # Clients
