@@ -3,7 +3,7 @@
 2. [Package Tracker](#package-tracker)
 3. [Plantsensors](#plantsensors)
 4. [Homeautomation Backend](#homeautomation-backend)
-4. [Homeautomation Backend](#homeautomation-backend)
+4. [Google calendar API](#google-calendar-api)
 
 ----
 
@@ -35,7 +35,7 @@ The main idea is to overview delievery-companies mails in a isolated gmail accou
 https://developers.home-assistant.io/docs/api/websocket/
 
 
-## Google API
+## Google Calendar API
 ### How to activate and use with js
 https://developers.google.com/calendar/quickstart/js
 
