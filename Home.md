@@ -1,8 +1,10 @@
 Welcome to the HomeApp wiki!
 
-Planned Component Structure and Communication
 
-# Backend Docker Container
+
+# Planned Component Structure and Communication
+
+## Backend Docker Container
 * Sonos Websocket
 * Sonos API node server
 * Hafas Websocket
@@ -14,11 +16,11 @@ Planned Component Structure and Communication
     * health data management
     * AutomationTools
 
-# External APIs
+## External APIs
 * https://openweathermap.org
 * https://developers.aftership.com/reference/overview
 
 
-# Clients
-* Electron app for on Mac or Windows
-* Docker Vue JS Server for web interface for tablets
+## Clients
+* Electron Vue App for Mac or Windows
+* Vue Client for web interface for tablets
