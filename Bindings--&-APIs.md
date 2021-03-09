@@ -2,7 +2,8 @@
 1. [Weather](#weather)
 2. [Package Tracker](#package-tracker)
 3. [Plantsensors](#plantsensors)
-6. [Homeautomation Backend](#homeautomation-backend)
+4. [Homeautomation Backend](#homeautomation-backend)
+4. [Homeautomation Backend](#homeautomation-backend)
 
 ----
 
@@ -32,3 +33,10 @@ The main idea is to overview delievery-companies mails in a isolated gmail accou
 ### home assistant
 
 https://developers.home-assistant.io/docs/api/websocket/
+
+
+## Google API
+### How to activate and use with js
+https://developers.google.com/calendar/quickstart/js
+
+- save api and client id in config.json
