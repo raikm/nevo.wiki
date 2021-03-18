@@ -44,6 +44,6 @@ https://developers.google.com/calendar/quickstart/js
 
 ## Sonos API
 
-[Sonos API GitHub Respository](https://github.com/jishi/node-sonos-http-api)
-[Sonos Push Server GitHub Respository](https://github.com/TimoKorinth/sonos-push-server)
+- [Sonos API GitHub Respository](https://github.com/jishi/node-sonos-http-api)
+- [Sonos Push Server GitHub Respository](https://github.com/TimoKorinth/sonos-push-server)
 
