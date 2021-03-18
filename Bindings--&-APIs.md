@@ -3,7 +3,8 @@
 2. [Package Tracker](#package-tracker)
 3. [Plantsensors](#plantsensors)
 4. [Homeautomation Backend](#homeautomation-backend)
-4. [Google calendar API](#google-calendar-api)
+5. [Google calendar API](#google-calendar-api)
+6. [Sonos API](#sonos-api)
 
 ----
 
@@ -40,3 +41,9 @@ https://developers.home-assistant.io/docs/api/websocket/
 https://developers.google.com/calendar/quickstart/js
 
 - save api and client id in config.json
+
+## Sonos API
+
+[Sonos API GitHub Respository](https://github.com/jishi/node-sonos-http-api)
+[Sonos Push Server GitHub Respository](https://github.com/TimoKorinth/sonos-push-server)
+
