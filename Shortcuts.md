@@ -50,13 +50,14 @@ shortcut_movie_mode:
   mode: single
 
 ```
-### configuration in home assistant
+### Configuration in home assistant
 
 ![](https://user-images.githubusercontent.com/23355792/113172336-a183c480-9248-11eb-9722-c0ee6e3de74a.png)
 
-### appearance on the dashboard
+### Appearance on the dashboard
 
 ![](https://user-images.githubusercontent.com/23355792/113172246-89ac4080-9248-11eb-8167-b664f98aca57.png)
 
+The buttons get created depending on all entity_id's who follow the name convention "script.shortcut_"
 
-TODO Sketchup about the logic how to fetch scripts and let them appear as shortcut buttons
+If a button gets clicked it sends a REST POST Message to the home assistant backend to trigger the clicked script to run.
