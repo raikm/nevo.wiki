@@ -6,3 +6,12 @@
 
 ```npm run test:unit-watch```
 
+## copy database from docker container
+
+```sudo docker cp home-django-server:/code/panorama_data.sqlite3 /mnt```
+
+## run docker container with local config
+
+```docker run -d —network=host —name home-assistant -v /home/pi/Documents/Docker/Home_Assistant:/config  homeassistant/home-assistant```
+
+
