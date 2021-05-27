@@ -6,6 +6,10 @@
 
 ```npm run test:unit-watch```
 
+## (re-)build docker container
+
+```sudo docker build -t pi/homepanorama .```
+
 ## copy database from docker container
 
 ```sudo docker cp home-django-server:/code/panorama_data.sqlite3 /mnt```
