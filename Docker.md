@@ -1,0 +1,1 @@
+docker build https://github.com/raikm/homepanorama.git#electron-vite-vue3-ts
